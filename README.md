@@ -1,15 +1,15 @@
 ### Olá! Eu sou Isabella Neris Farias 👋
-*💻 Estudante de Ciência da Computação
+💻 Estudante de Ciência da Computação
 
-***Sou estudante de Ciência da Computação apaixonada por tecnologia, programação e criação de soluções digitais.
+Sou estudante de Ciência da Computação apaixonada por tecnologia, programação e criação de soluções digitais.
 
-***Atualmente, estou desenvolvendo minhas habilidades em programação, desenvolvimento de sistemas e UI/UX, buscando transformar ideias em projetos funcionais, intuitivos e visualmente interessantes.
+Atualmente, estou desenvolvendo minhas habilidades em programação, desenvolvimento de sistemas e UI/UX, buscando transformar ideias em projetos funcionais, intuitivos e visualmente interessantes.
 
 ### 🚀 Sempre aprendendo, criando e explorando novas tecnologias!
 
-** 👩‍💻 Sobre mim
-** * 🎓 Estudante de Ciência da Computação
-** * 💻 Interesse em Desenvolvimento de Software
+👩‍💻 Sobre mim
+🎓 Estudante de Ciência da Computação
+💻 Interesse em Desenvolvimento de Software
 ** * 🎨 Interesse em UI/UX e Design de Interfaces
 ** * 🧠 Apaixonada por tecnologia e programação
 ** * 🧩 Gosto de resolver problemas através da programação
