@@ -7,7 +7,7 @@
 
 ### 🚀 Sempre aprendendo, criando e explorando novas tecnologias!
 
-** * 👩‍💻 Sobre mim
+** 👩‍💻 Sobre mim
 ** * 🎓 Estudante de Ciência da Computação
 ** * 💻 Interesse em Desenvolvimento de Software
 ** * 🎨 Interesse em UI/UX e Design de Interfaces
