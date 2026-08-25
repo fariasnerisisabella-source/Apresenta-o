@@ -1,28 +1,28 @@
-###Olá! Eu sou Isabella Neris Farias 👋
+### Olá! Eu sou Isabella Neris Farias 👋
 *💻 Estudante de Ciência da Computação
 
 *Sou estudante de Ciência da Computação apaixonada por tecnologia, programação e criação de soluções digitais.
 
 *Atualmente, estou desenvolvendo minhas habilidades em programação, desenvolvimento de sistemas e UI/UX, buscando transformar ideias em projetos funcionais, intuitivos e visualmente interessantes.
 
-###🚀 Sempre aprendendo, criando e explorando novas tecnologias!
+### 🚀 Sempre aprendendo, criando e explorando novas tecnologias!
 
-***👩‍💻 Sobre mim
-***🎓 Estudante de Ciência da Computação
-***💻 Interesse em Desenvolvimento de Software
-***🎨 Interesse em UI/UX e Design de Interfaces
-***🧠 Apaixonada por tecnologia e programação
-***🧩 Gosto de resolver problemas através da programação
-***🚀 Atualmente aprimorando meus conhecimentos em Python, C e HTML
-***🛠️ Linguagens e Tecnologias
-***💻 Linguagens
+** *👩‍💻 Sobre mim
+** *🎓 Estudante de Ciência da Computação
+** *💻 Interesse em Desenvolvimento de Software
+** *🎨 Interesse em UI/UX e Design de Interfaces
+** *🧠 Apaixonada por tecnologia e programação
+** *🧩 Gosto de resolver problemas através da programação
+** *🚀 Atualmente aprimorando meus conhecimentos em Python, C e HTML
+** *🛠️ Linguagens e Tecnologias
+** *💻 Linguagens
 <p> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> </p>
-***🎨 Design & UI/UX
+** *🎨 Design & UI/UX
 <p> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" /> </p>
 ***🔧 Ferramentas
 <p> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </p>
-***🚀 Projetos em Destaque
-***💡 Projetos de Programação
+** *🚀 Projetos em Destaque
+** *💡 Projetos de Programação
 
 ###🐍 Projetos em Python
 *Projetos e exercícios desenvolvidos para praticar lógica de programação, algoritmos, estruturas de dados e resolução de problemas.
