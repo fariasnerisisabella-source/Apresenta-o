@@ -7,15 +7,15 @@
 
 ### 🚀 Sempre aprendendo, criando e explorando novas tecnologias!
 
-** *👩‍💻 Sobre mim
-** *🎓 Estudante de Ciência da Computação
-** *💻 Interesse em Desenvolvimento de Software
-** *🎨 Interesse em UI/UX e Design de Interfaces
-** *🧠 Apaixonada por tecnologia e programação
-** *🧩 Gosto de resolver problemas através da programação
-** *🚀 Atualmente aprimorando meus conhecimentos em Python, C e HTML
-** *🛠️ Linguagens e Tecnologias
-** *💻 Linguagens
+** * 👩‍💻 Sobre mim
+** * 🎓 Estudante de Ciência da Computação
+** * 💻 Interesse em Desenvolvimento de Software
+** * 🎨 Interesse em UI/UX e Design de Interfaces
+** * 🧠 Apaixonada por tecnologia e programação
+** * 🧩 Gosto de resolver problemas através da programação
+** * 🚀 Atualmente aprimorando meus conhecimentos em Python, C e HTML
+** * 🛠️ Linguagens e Tecnologias
+** * 💻 Linguagens
 <p> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> </p>
 ** *🎨 Design & UI/UX
 <p> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" /> </p>
